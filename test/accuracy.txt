@@ -1,0 +1,26 @@
+✅ RandomForest + TF-IDF Train Accuracy: 1.0
+📉 Baseline RF Accuracy (no TF-IDF): 0.9798
+📈 Improvement: 0.0202
+
+TOP IMPORTANT FEATURES:
+                 feature  importance
+477       name_tfidf__mr    0.092977
+622          scale__Fare    0.085346
+619           scale__Age    0.064771
+612      title_tfidf__mr    0.059999
+618           scale__Sex    0.051153
+617        scale__Pclass    0.046440
+469     name_tfidf__miss    0.034534
+478      name_tfidf__mrs    0.029622
+609    title_tfidf__miss    0.025601
+620         scale__SibSp    0.025282
+613     title_tfidf__mrs    0.023805
+623      scale__Embarked    0.016707
+621         scale__Parch    0.013655
+580  name_tfidf__william    0.008149
+453   name_tfidf__master    0.007286
+365    name_tfidf__henry    0.006535
+452     name_tfidf__mary    0.005917
+396     name_tfidf__john    0.005878
+87      name_tfidf__carl    0.005675
+39      name_tfidf__anna    0.005619

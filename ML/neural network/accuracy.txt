@@ -1,0 +1,1 @@
+Neural Network Train Accuracy: 0.8832772166105499
